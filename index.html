@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit 2 (Organisation) Interactive End of Unit Assessment</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+        }
+        .question-card {
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+        }
+        .grade-u { background-color: #fef2f2; border-color: #ef4444; }
+        .grade-1 { background-color: #fef3c7; border-color: #f59e0b; }
+        .grade-2 { background-color: #fde68a; border-color: #eab308; }
+        .grade-3 { background-color: #d1fae5; border-color: #10b981; }
+        .grade-4 { background-color: #cffafe; border-color: #06b6d4; }
+        .grade-5 { background-color: #bfdbfe; border-color: #3b82f6; }
+        .grade-6 { background-color: #c7d2fe; border-color: #6366f1; }
+        .grade-7 { background-color: #ddd6fe; border-color: #8b5cf6; }
+        .grade-8 { background-color: #e9d5ff; border-color: #a855f7; }
+        .grade-9 { background-color: #fbcfe8; border-color: #ec4899; }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <div class="max-w-4xl mx-auto">
+        <!-- Header -->
+        <header class="text-center mb-10 p-6 bg-white rounded-xl shadow-lg">
+            <h1 class="text-3xl font-bold text-gray-800">Unit 2 (Organisation) Interactive End of Unit Assessment</h1>
+            <!-- Timer has been added here -->
+            <p class="text-gray-500 mt-2 text-lg">Total Marks: 24 | Time remaining: <span id="timer" class="font-bold text-indigo-600 text-2xl inline-block ml-1">30:00</span></p>
+        </header>
+
+        <!-- Question Section -->
+        <div id="questions-container" class="space-y-8 mb-10">
+            <!-- Question 1 -->
+            <div id="q1-card" class="question-card bg-white p-6 rounded-xl border-l-4 border-indigo-500">
+                <h2 class="text-xl font-semibold mb-3 text-indigo-700">1. Nutrient Analysis of Energy Bars (6 marks)</h2>
+                <p class="text-gray-700 leading-relaxed mb-4">A sports nutritionist is analysing different energy bars to find out which one provides the most balanced nutrients for athletes.</p>
+                <ol class="list-decimal list-inside ml-4 text-gray-700 space-y-2 mb-4">
+                    <li>Describe how the nutritionist could test the energy bars for the presence of glucose, starch, protein, and fats or oils.</li>
+                    <li>Explain how the results would help determine which bar is most suitable for providing energy and supporting muscle repair.</li>
+                </ol>
+                <textarea id="answer1" rows="6" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-indigo-500 focus:border-indigo-500" placeholder="Write your answer here..."></textarea>
+                <div id="feedback1" class="mt-4 p-3 rounded-lg hidden"></div>
+            </div>
+
+            <!-- Question 2 -->
+            <div id="q2-card" class="question-card bg-white p-6 rounded-xl border-l-4 border-indigo-500">
+                <h2 class="text-xl font-semibold mb-3 text-indigo-700">2. Treatments for Coronary Heart Disease (6 marks)</h2>
+                <p class="text-gray-700 leading-relaxed mb-4">A doctor is treating two patients with coronary heart disease (CHD). Patient A has been advised to make lifestyle changes such as improving diet and exercising regularly. Patient B has been fitted with a stent to keep the coronary artery open.</p>
+                <p class="text-gray-700 leading-relaxed mb-4">Evaluate the advantages and disadvantages of these two treatments for coronary heart disease. In your answer, you should use your knowledge of how the heart works and the causes of CHD to justify which treatment may be more suitable in the long term.</p>
+                <textarea id="answer2" rows="6" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-indigo-500 focus:border-indigo-500" placeholder="Write your answer here..."></textarea>
+                <div id="feedback2" class="mt-4 p-3 rounded-lg hidden"></div>
+            </div>
+
+            <!-- Question 3 -->
+            <div id="q3-card" class="question-card bg-white p-6 rounded-xl border-l-4 border-indigo-500">
+                <h2 class="text-xl font-semibold mb-3 text-indigo-700">3. Tumour Differentiation (6 marks)</h2>
+                <p class="text-gray-700 leading-relaxed mb-4">A doctor is explaining to a patient that they have discovered a tumour during a routine health check. The doctor needs to determine whether the tumour is benign or malignant.</p>
+                <p class="text-gray-700 leading-relaxed mb-4">Evaluate how the characteristics and effects of benign and malignant tumours differ and discuss how these differences influence decisions about treatment and prognosis in patients.</p>
+                <textarea id="answer3" rows="6" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-indigo-500 focus:border-indigo-500" placeholder="Write your answer here..."></textarea>
+                <div id="feedback3" class="mt-4 p-3 rounded-lg hidden"></div>
+            </div>
+
+            <!-- Question 4 -->
+            <div id="q4-card" class="question-card bg-white p-6 rounded-xl border-l-4 border-indigo-500">
+                <h2 class="text-xl font-semibold mb-3 text-indigo-700">4. Enzyme Action in Washing Powder (6 marks)</h2>
+                <p class="text-gray-700 leading-relaxed mb-4">A biotechnology company is developing a new enzyme-based washing powder designed to remove stains at low temperatures. The company claims that the enzymes work efficiently because of their specific “lock and key” action.</p>
+                <p class="text-gray-700 leading-relaxed mb-4">Evaluate how the lock and key model explains enzyme activity and how factors such as temperature and pH could affect the performance of the washing powder. Use your knowledge of enzyme structure and function to support your answer.</p>
+                <textarea id="answer4" rows="6" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-indigo-500 focus:border-indigo-500" placeholder="Write your answer here..."></textarea>
+                <div id="feedback4" class="mt-4 p-3 rounded-lg hidden"></div>
+            </div>
+        </div>
+
+        <!-- Submit Button -->
+        <div class="text-center mb-10">
+            <button id="submit-btn" onclick="submitAssessment()" class="px-8 py-3 bg-indigo-600 text-white font-bold rounded-full hover:bg-indigo-700 transition duration-300 transform hover:scale-105 shadow-xl disabled:opacity-50" aria-live="polite">
+                Submit & Get Feedback
+            </button>
+            <div id="loading-message" class="mt-4 text-indigo-600 font-semibold hidden">
+                <svg class="animate-spin -ml-1 mr-3 h-5 w-5 text-indigo-600 inline-block" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                    <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                    <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                </svg>
+                Marking your paper and generating feedback... this may take a moment.
+            </div>
+        </div>
+
+        <!-- Results Section -->
+        <div id="results-section" class="bg-white p-8 rounded-xl shadow-2xl hidden mb-12 border-t-8 border-indigo-600">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6 border-b pb-2">Assessment Results</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+                <div class="p-4 bg-gray-100 rounded-lg">
+                    <p class="text-sm font-medium text-gray-500">Total Score</p>
+                    <p id="total-score" class="text-3xl font-extrabold text-indigo-600 mt-1">0 / 24</p>
+                </div>
+                <div class="p-4 bg-gray-100 rounded-lg">
+                    <p class="text-sm font-medium text-gray-500">Percentage</p>
+                    <p id="percentage" class="text-3xl font-extrabold text-indigo-600 mt-1">0.0%</p>
+                </div>
+                <div class="p-4 rounded-lg border-2" id="grade-box">
+                    <p class="text-sm font-medium text-gray-500">Overall Grade</p>
+                    <p id="grade" class="text-3xl font-extrabold mt-1">U</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // API Configuration (API Key is handled by the environment)
+        const MODEL_NAME = "gemini-2.5-flash-preview-09-2025";
+        const API_URL = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL_NAME}:generateContent`;
+        const apiKey = "AIzaSyDgV98xnjVUi2rRbWqw7YWBM-oqInc_7Ws"; // Leave as empty string for environment to inject key
+
+        const QUESTIONS = [
+            { id: 1, text: "A sports nutritionist is analysing different energy bars to find out which one provides the most balanced nutrients for athletes. Describe how the nutritionist could test the energy bars for the presence of glucose, starch, protein, and fats or oils. Explain how the results would help determine which bar is most suitable for providing energy and supporting muscle repair." },
+            { id: 2, text: "A doctor is treating two patients with coronary heart disease (CHD). Patient A has been advised to make lifestyle changes such as improving diet and exercising regularly. Patient B has been fitted with a stent to keep the coronary artery open. Evaluate the advantages and disadvantages of these two treatments for coronary heart disease. In your answer, you should use your knowledge of how the heart works and the causes of CHD to justify which treatment may be more suitable in the long term." },
+            { id: 3, text: "A doctor is explaining to a patient that they have discovered a tumour during a routine health check. The doctor needs to determine whether the tumour is benign or malignant. Evaluate how the characteristics and effects of benign and malignant tumours differ and discuss how these differences influence decisions about treatment and prognosis in patients." },
+            { id: 4, text: "A biotechnology company is developing a new enzyme-based washing powder designed to remove stains at low temperatures. The company claims that the enzymes work efficiently because of their specific “lock and key” action. Evaluate how the lock and key model explains enzyme activity and how factors such as temperature and pH could affect the performance of the washing powder. Use your knowledge of enzyme structure and function to support your answer." }
+        ];
+
+        // --- Timer Implementation ---
+        let timeInSeconds = 30 * 60; // 30 minutes
+        let timerInterval;
+
+        function updateTimerDisplay() {
+            const minutes = Math.floor(timeInSeconds / 60);
+            const seconds = timeInSeconds % 60;
+            const timeString = `${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+            
+            const timerElement = document.getElementById('timer');
+            timerElement.textContent = timeString;
+
+            // Visual feedback when time is low
+            if (timeInSeconds <= 60) {
+                timerElement.classList.remove('text-indigo-600', 'text-orange-500');
+                timerElement.classList.add('text-red-700', 'animate-pulse');
+            } else if (timeInSeconds <= 300) { // 5 minutes remaining
+                timerElement.classList.remove('text-indigo-600');
+                timerElement.classList.add('text-orange-500');
+            }
+
+            if (timeInSeconds <= 0) {
+                clearInterval(timerInterval);
+                timerExpired();
+            } else {
+                timeInSeconds--;
+            }
+        }
+
+        function timerExpired() {
+            const submitBtn = document.getElementById('submit-btn');
+            submitBtn.disabled = false; // Re-enable for submission
+            submitBtn.textContent = 'Time Up! Please Submit.';
+            submitBtn.classList.remove('bg-indigo-600', 'hover:bg-indigo-700');
+            submitBtn.classList.add('bg-red-500', 'hover:bg-red-600');
+
+            // Disable all text areas
+            document.querySelectorAll('textarea').forEach(textarea => {
+                textarea.disabled = true;
+                textarea.style.backgroundColor = '#f9fafb'; // Tailwind gray-50
+            });
+
+            // Add a visible notification
+            const header = document.querySelector('header');
+            const alert = document.createElement('div');
+            alert.className = 'bg-red-100 border border-red-400 text-red-700 px-4 py-3 rounded relative mb-4';
+            alert.innerHTML = '<strong class="font-bold">Time has expired!</strong> Your answers have been locked. Please click "Time Up! Please Submit." to grade what you have written.';
+            header.after(alert);
+        }
+
+        function startTimer() {
+            // Check if timer already running
+            if (timerInterval) return;
+            updateTimerDisplay(); // Initial call to show 30:00
+            timerInterval = setInterval(updateTimerDisplay, 1000);
+        }
+
+        document.addEventListener('DOMContentLoaded', startTimer);
+        // --- End Timer Implementation ---
+
+
+        /**
+         * Calculates the grade based on the percentage score.
+         * @param {number} percentage - The score as a percentage (0-100).
+         * @returns {object} - Object containing grade and Tailwind color class.
+         */
+        function calculateGrade(percentage) {
+            if (percentage > 75) return { grade: 'Grade 9', class: 'grade-9 border-pink-600 text-pink-700' };
+            if (percentage > 70) return { grade: 'Grade 8', class: 'grade-8 border-purple-600 text-purple-700' };
+            if (percentage > 60) return { grade: 'Grade 7', class: 'grade-7 border-violet-600 text-violet-700' };
+            if (percentage > 50) return { grade: 'Grade 6', class: 'grade-6 border-indigo-600 text-indigo-700' };
+            if (percentage > 45) return { grade: 'Grade 5', class: 'grade-5 border-blue-600 text-blue-700' };
+            if (percentage > 40) return { grade: 'Grade 4', class: 'grade-4 border-cyan-600 text-cyan-700' };
+            if (percentage > 30) return { grade: 'Grade 3', class: 'grade-3 border-emerald-600 text-emerald-700' };
+            if (percentage > 20) return { grade: 'Grade 2', class: 'grade-2 border-yellow-600 text-yellow-700' };
+            if (percentage > 10) return { grade: 'Grade 1', class: 'grade-1 border-amber-600 text-amber-700' };
+            return { grade: 'U', class: 'grade-u border-red-600 text-red-700' };
+        }
+
+        /**
+         * Generic fetch wrapper with exponential backoff.
+         */
+        async function fetchWithBackoff(url, options, retries = 3, delay = 1000) {
+            for (let i = 0; i < retries; i++) {
+                try {
+                    const response = await fetch(url, options);
+                    if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
+                    return response;
+                } catch (error) {
+                    if (i === retries - 1) {
+                        console.error("API call failed after all retries.", error);
+                        throw new Error("Failed to connect to the grading service. Please try again later.");
+                    }
+                    await new Promise(resolve => setTimeout(resolve, delay * (2 ** i)));
+                }
+            }
+        }
+
+        /**
+         * Calls the Gemini API to mark all questions and provide feedback.
+         */
+        async function getAssessmentResults(userAnswers) {
+            const systemPrompt = `You are a professional Science Examiner marking a high school level (GCSE/IGCSE) biology paper on the topic of "Organisation". The total score for the entire paper is 24 marks (4 questions, 6 marks each).
+
+            Your task is to:
+            1.  Mark the student's answer for each question out of 6.
+            2.  Provide specific, constructive feedback for each answer, indicating what they did well and what key points they missed or could improve on. The feedback should be professional and encouraging.
+            3.  Return the results ONLY as a JSON array matching the provided schema. DO NOT include any explanatory text outside the JSON.
+
+            The assessment contains four 6-mark questions.
+
+            Question 1 Topic: Biological molecules tests and roles (6 marks).
+            Question 2 Topic: CHD treatments (lifestyle vs. stents) and long-term suitability (6 marks).
+            Question 3 Topic: Benign vs. malignant tumours, characteristics, and treatment decisions (6 marks).
+            Question 4 Topic: Lock and key model, enzyme factors (temp/pH) and structure/function (6 marks).
+            `;
+
+            const prompt = `Here are the student's answers to the four questions:
+            ---
+            Q1 Answer (6 marks): ${userAnswers[0].answer}
+            ---
+            Q2 Answer (6 marks): ${userAnswers[1].answer}
+            ---
+            Q3 Answer (6 marks): ${userAnswers[2].answer}
+            ---
+            Q4 Answer (6 marks): ${userAnswers[3].answer}
+            `;
+
+            const payload = {
+                contents: [{ parts: [{ text: prompt }] }],
+                systemInstruction: {
+                    parts: [{ text: systemPrompt }]
+                },
+                generationConfig: {
+                    responseMimeType: "application/json",
+                    responseSchema: {
+                        type: "ARRAY",
+                        items: {
+                            type: "OBJECT",
+                            properties: {
+                                "questionId": { "type": "INTEGER", "description": "The ID of the question (1, 2, 3, or 4)." },
+                                "score": { "type": "INTEGER", "description": "The mark awarded out of 6 for this question." },
+                                "feedback": { "type": "STRING", "description": "Specific, constructive feedback for the student's answer." }
+                            },
+                            "required": ["questionId", "score", "feedback"]
+                        }
+                    }
+                }
+            };
+
+            try {
+                const response = await fetchWithBackoff(`${API_URL}?key=${apiKey}`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+
+                const result = await response.json();
+                const jsonText = result.candidates?.[0]?.content?.parts?.[0]?.text;
+
+                if (!jsonText) {
+                    throw new Error("Invalid response format from the grading service.");
+                }
+
+                return JSON.parse(jsonText);
+
+            } catch (error) {
+                console.error("Error during API call:", error);
+                // Display user-friendly error
+                document.getElementById('loading-message').textContent = "Error: Failed to grade assessment. " + error.message;
+                document.getElementById('loading-message').classList.remove('text-indigo-600');
+                document.getElementById('loading-message').classList.add('text-red-600');
+                throw error; // Re-throw to stop further processing
+            }
+        }
+
+        /**
+         * Main function to handle assessment submission.
+         */
+        async function submitAssessment() {
+            const submitBtn = document.getElementById('submit-btn');
+            const loadingMsg = document.getElementById('loading-message');
+            const resultsSection = document.getElementById('results-section');
+
+            // 1. Gather User Answers
+            const userAnswers = QUESTIONS.map(q => ({
+                id: q.id,
+                answer: document.getElementById(`answer${q.id}`).value.trim()
+            }));
+
+            // Basic validation
+            if (userAnswers.some(a => a.answer.length < 5)) {
+                // Check if time has expired (to prevent re-alerting if submission fails after timer expires)
+                if (timeInSeconds > 0) {
+                     alert("Please write a meaningful answer (at least 5 characters) for all questions before submitting.");
+                } else {
+                     // If time expired, allow submission of partial answers
+                     console.log("Submitting partial answers after time expired.");
+                }
+                // Return if time has not expired and answers are too short.
+                if (timeInSeconds > 0) return;
+            }
+
+            // 2. UI State: Disable button and show loading
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Submitting...';
+            loadingMsg.classList.remove('hidden');
+            resultsSection.classList.add('hidden');
+            clearInterval(timerInterval); // Stop the timer on submission
+
+            try {
+                // 3. Get Results from AI
+                const allResults = await getAssessmentResults(userAnswers);
+                
+                let totalScore = 0;
+                const totalMarks = 24;
+
+                // 4. Process and Display Individual Results
+                allResults.forEach(result => {
+                    const qId = result.questionId;
+                    const score = Math.min(6, Math.max(0, result.score)); // Clamp score between 0 and 6
+                    totalScore += score;
+
+                    const feedbackElement = document.getElementById(`feedback${qId}`);
+                    const cardElement = document.getElementById(`q${qId}-card`);
+
+                    // Display feedback
+                    feedbackElement.innerHTML = `
+                        <p class="font-bold text-lg text-green-700 border-b border-green-300 pb-2 mb-2">Score: ${score} / 6</p>
+                        <p class="text-gray-800">${result.feedback}</p>
+                    `;
+                    feedbackElement.classList.remove('hidden');
+                    feedbackElement.classList.add('bg-green-50', 'border-green-300', 'border');
+
+                    // Highlight the question card
+                    cardElement.classList.remove('border-indigo-500');
+                    cardElement.classList.add('border-green-600');
+                });
+
+                // 5. Calculate and Display Overall Results
+                const percentage = (totalScore / totalMarks) * 100;
+                const finalGrade = calculateGrade(percentage);
+
+                document.getElementById('total-score').textContent = `${totalScore} / ${totalMarks}`;
+                document.getElementById('percentage').textContent = `${percentage.toFixed(1)}%`;
+                document.getElementById('grade').textContent = finalGrade.grade;
+
+                const gradeBox = document.getElementById('grade-box');
+                // Remove previous grade classes and apply new ones
+                gradeBox.className = 'p-4 rounded-lg border-2 ' + finalGrade.class;
+
+                // 6. Show Results Section
+                resultsSection.classList.remove('hidden');
+                
+                // Scroll to results
+                resultsSection.scrollIntoView({ behavior: 'smooth' });
+
+            } catch (error) {
+                // Error handling done inside fetch/getAssessmentResults
+            } finally {
+                // 7. UI State: Reset button
+                submitBtn.disabled = false;
+                submitBtn.textContent = 'Submit & Get Feedback';
+                loadingMsg.classList.add('hidden');
+            }
+        }
+    </script>
+</body>
+</html>
+
